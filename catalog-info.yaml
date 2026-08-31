@@ -1,0 +1,14 @@
+apiVersion: backstage.io/v1alpha1
+kind: System
+metadata:
+  name: System_1
+  title: System_1System_1
+  description: System_1
+  tags: []
+spec:
+  owner: user:default/shivam.nagarkoti@nagarro.com
+  lifecycle: deprecated
+  type: feature-set
+  fullAccess: []
+  limitedAccess: []
+  blockedAccess: []
